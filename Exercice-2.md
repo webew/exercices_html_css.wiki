@@ -1,4 +1,3 @@
-<h2>Exercice 2</h2>
 <p>A partir de l’exercice précedent, ajoutez une propriété Css pour centrer le texte horizontalement.
 <br><br>
 
