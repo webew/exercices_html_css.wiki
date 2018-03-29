@@ -10,6 +10,6 @@ Pouvez-vous corriger le code afin d’obtenir le résultat souhaité?
 
 <img src='https://github.com/webew/exercices_html_css/blob/master/Image1.png'>
 <br><br>
-Pouvez-vous corriger le code afin d’obtenir le résultat souhaité?
+Pouvez-vous corriger le code afin d’obtenir le résultat souhaité ?
 </p>
-
+<img src='https://github.com/webew/exercices_html_css/blob/master/Image3.png'>
