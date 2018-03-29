@@ -1,4 +1,3 @@
-<h2>Exercice 1</h2>
 <p>Le développeur du code suivant a manifestement oublié quelque chose (il s’attend à voir le texte en rouge).<br><br>
 - Arborescence du projet:<br><br><img src='https://github.com/webew/exercices_html_css/blob/master/Image2.png'><br>
 - Le code:<br><br><img src='https://github.com/webew/exercices_html_css/blob/master/Image1.png'>
